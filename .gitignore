@@ -1,0 +1,10 @@
+resultados_portafolio_*/
+resultados_portafolio_*.zip
+*.env
+.env*
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+data/
+private/
